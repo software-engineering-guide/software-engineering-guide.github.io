@@ -65,7 +65,9 @@ export const LOCALE_LABELS = {
   'de-at': 'Deutsch - Österreich',
   'da-dk': 'Dansk - Danmark',
   'fr-be': 'Français - Belgique',
-  'ur-pk': 'اردو - پاکستان'
+  'ur-pk': 'اردو - پاکستان',
+  'bg-001': 'Български',
+  'bg-bg': 'Български - България'
 };
 
 /** @param {string} code */

@@ -7,6 +7,8 @@ the top. Dates use ISO 8601 (YYYY-MM-DD).
 
 ### Added
 
+- Locales `bg-bg` (Bulgarian, Bulgaria) and `bg-001` (Bulgarian): all 147 chapters translated
+  (`bg-001` is a copy of `bg-bg`). Machine translated, not reviewed by native speakers.
 - Locales `da-dk` (Danish, Denmark), `fr-be` (French, Belgium), and `ur-pk` (Urdu, Pakistan): sibling
   copies of `da-001`, `fr-fr`, and `ur-001`, not new translations and not reviewed by native speakers.
 

@@ -41,6 +41,39 @@ const EN = {
 
 /** @type {Record<string, Partial<typeof EN>>} */
 const OVERRIDES = {
+  'bg-001': {
+    siteName: 'Наръчник по софтуерно инженерство',
+    skipToContent: 'Към основното съдържание',
+    home: 'Начало',
+    startHere: 'Започнете тук',
+    tableOfContents: 'Съдържание',
+    examples: 'Примери',
+    contributing: 'Участие',
+    project: 'Проект',
+    part: 'Част',
+    chapter: 'Глава',
+    previous: 'Предишна',
+    next: 'Следваща',
+    pickerLink: 'Връзки в сайта',
+    pickerTheme: 'Тема',
+    pickerLocale: 'Език',
+    pickerTextSize: 'Размер на текста',
+    pickerShare: 'Споделяне',
+    shareEmail: 'Имейл',
+    shareCopyLink: 'Копиране на връзката',
+    notTranslated: 'Тази глава още не е преведена на този език. Показва се английският оригинал.',
+    otherLanguages: 'Достъпно и на',
+    viewInEnglish: 'Вижте на английски',
+    filterChapters: 'Филтриране на главите…',
+    search: 'Търсене',
+    searchInput: 'Търсене в сайта',
+    searchSubmit: 'Търсене',
+    footerTagline: 'Наръчник с добри практики за екипи от софтуерни разработчици, публикуван под',
+    footerOrgSuffix: 'организацията.',
+    footerLedBy: 'Ръководител',
+    contentSource: 'Източник на съдържанието',
+    siteSource: 'Изходен код на сайта'
+  },
   'cy-001': {
     siteName: 'Canllaw Peirianneg Meddalwedd',
     skipToContent: "Neidio i'r prif gynnwys",
@@ -591,6 +624,7 @@ const OVERRIDES = {
   }
 };
 
+OVERRIDES['bg-bg'] = OVERRIDES['bg-001'];
 OVERRIDES['ur-pk'] = OVERRIDES['ur-001'];
 OVERRIDES['fr-be'] = OVERRIDES['fr-001'];
 OVERRIDES['da-dk'] = OVERRIDES['da-001'];
@@ -639,6 +673,20 @@ export const EN_PART_TITLES = {
 
 /** @type {Record<string, Record<number, string>>} */
 export const PART_TITLE_OVERRIDES = {
+  'bg-001': {
+    1: 'Хора',
+    2: 'Софтуерно програмиране',
+    3: 'Системи',
+    4: 'Сигурност',
+    5: 'UI/UX дизайн',
+    6: 'Изкуствен интелект',
+    7: 'Данни, анализи и прозрения',
+    8: 'Автоматизация',
+    9: 'Операции, надеждност и наблюдаемост',
+    10: 'Управление на проекти, продукти и програми',
+    11: 'Поток: конвейери за откриване и доставка',
+    12: 'Приложения'
+  },
   'cy-001': {
     1: 'Pobl',
     2: 'Rhaglennu Meddalwedd',
@@ -879,6 +927,7 @@ export const PART_TITLE_OVERRIDES = {
   }
 };
 
+PART_TITLE_OVERRIDES['bg-bg'] = PART_TITLE_OVERRIDES['bg-001'];
 PART_TITLE_OVERRIDES['ur-pk'] = PART_TITLE_OVERRIDES['ur-001'];
 PART_TITLE_OVERRIDES['fr-be'] = PART_TITLE_OVERRIDES['fr-001'];
 PART_TITLE_OVERRIDES['da-dk'] = PART_TITLE_OVERRIDES['da-001'];
