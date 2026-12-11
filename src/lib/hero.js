@@ -1,6 +1,22 @@
 // Hand-authored hero strings (subheadline, intro, and the Translations label) and locale endonyms.
 /** @type {Record<string, Record<string, string>>} */
 export const HERO = {
+ "et-001": {
+  "headline": "Tarkvarainseneeria juhend",
+  "tagline": "Tasuta · avatud · kogukonna hooldatud",
+  "intro": "Heade tavade juhend tarkvaraarendajate meeskondadele, mis hõlmab töötamisviise, programmeerimisoskust, arhitektuuri, turvalisust, tehisintellekti, andmeid ja analüütikat, UI/UX-i, automatiseerimist, tarnet, operatsioone, voogu ja juhtimist, idufirmadele, suurettevõtetele ja riigiasutustele.",
+  "start": "Alusta lugemist",
+  "contents": "Sisukord",
+  "translations": "Tõlked: "
+ },
+ "et-ee": {
+  "headline": "Tarkvarainseneeria juhend",
+  "tagline": "Tasuta · avatud · kogukonna hooldatud",
+  "intro": "Heade tavade juhend tarkvaraarendajate meeskondadele, mis hõlmab töötamisviise, programmeerimisoskust, arhitektuuri, turvalisust, tehisintellekti, andmeid ja analüütikat, UI/UX-i, automatiseerimist, tarnet, operatsioone, voogu ja juhtimist, idufirmadele, suurettevõtetele ja riigiasutustele.",
+  "start": "Alusta lugemist",
+  "contents": "Sisukord",
+  "translations": "Tõlked: "
+ },
  "bg-bg": {
   "headline": "Наръчник по софтуерно инженерство",
   "tagline": "Безплатен · отворен · поддържан от общността",
@@ -571,5 +587,7 @@ export const ENDONYMS = {
  "fr-be": "Français (Belgique)",
  "ur-pk": "اردو (پاکستان)",
  "bg-001": "Български",
- "bg-bg": "Български (България)"
+ "bg-bg": "Български (България)",
+ "et-ee": "Eesti (Eesti)",
+ "et-001": "Eesti"
 };

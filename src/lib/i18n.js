@@ -74,6 +74,39 @@ const OVERRIDES = {
     contentSource: 'Източник на съдържанието',
     siteSource: 'Изходен код на сайта'
   },
+  'et-ee': {
+    siteName: 'Tarkvarainseneeria juhend',
+    skipToContent: 'Põhisisu juurde',
+    home: 'Avaleht',
+    startHere: 'Alusta siit',
+    tableOfContents: 'Sisukord',
+    examples: 'Näited',
+    contributing: 'Panustamine',
+    project: 'Projekt',
+    part: 'Osa',
+    chapter: 'Peatükk',
+    previous: 'Eelmine',
+    next: 'Järgmine',
+    pickerLink: 'Saidi lingid',
+    pickerTheme: 'Teema',
+    pickerLocale: 'Keel',
+    pickerTextSize: 'Teksti suurus',
+    pickerShare: 'Jaga',
+    shareEmail: 'E-post',
+    shareCopyLink: 'Kopeeri link',
+    notTranslated: 'See peatükk ei ole veel sellesse keelde tõlgitud. Kuvatakse ingliskeelset originaali.',
+    otherLanguages: 'Saadaval ka keeles',
+    viewInEnglish: 'Vaata inglise keeles',
+    filterChapters: 'Filtreeri peatükke…',
+    search: 'Otsing',
+    searchInput: 'Otsi saidilt',
+    searchSubmit: 'Otsi',
+    footerTagline: 'Heade tavade juhend tarkvaraarendajate meeskondadele, avaldatud organisatsiooni',
+    footerOrgSuffix: 'all.',
+    footerLedBy: 'Juhtija',
+    contentSource: 'Sisu allikas',
+    siteSource: 'Saidi allikas'
+  },
   'cy-001': {
     siteName: 'Canllaw Peirianneg Meddalwedd',
     skipToContent: "Neidio i'r prif gynnwys",
@@ -624,6 +657,7 @@ const OVERRIDES = {
   }
 };
 
+OVERRIDES['et-001'] = OVERRIDES['et-ee'];
 OVERRIDES['bg-bg'] = OVERRIDES['bg-001'];
 OVERRIDES['ur-pk'] = OVERRIDES['ur-001'];
 OVERRIDES['fr-be'] = OVERRIDES['fr-001'];
@@ -686,6 +720,20 @@ export const PART_TITLE_OVERRIDES = {
     10: 'Управление на проекти, продукти и програми',
     11: 'Поток: конвейери за откриване и доставка',
     12: 'Приложения'
+  },
+  'et-ee': {
+    1: 'Inimesed',
+    2: 'Tarkvara programmeerimine',
+    3: 'Süsteemid',
+    4: 'Turvalisus',
+    5: 'UI/UX disain',
+    6: 'Tehisintellekt',
+    7: 'Andmed, analüütika ja sisenägemus',
+    8: 'Automatiseerimine',
+    9: 'Operatsioonid, töökindlus ja jälgitavus',
+    10: 'Projekti-, toote- ja programmijuhtimine',
+    11: 'Voog: avastus- ja tarnetorustikud',
+    12: 'Lisad'
   },
   'cy-001': {
     1: 'Pobl',
@@ -927,6 +975,7 @@ export const PART_TITLE_OVERRIDES = {
   }
 };
 
+PART_TITLE_OVERRIDES['et-001'] = PART_TITLE_OVERRIDES['et-ee'];
 PART_TITLE_OVERRIDES['bg-bg'] = PART_TITLE_OVERRIDES['bg-001'];
 PART_TITLE_OVERRIDES['ur-pk'] = PART_TITLE_OVERRIDES['ur-001'];
 PART_TITLE_OVERRIDES['fr-be'] = PART_TITLE_OVERRIDES['fr-001'];
