@@ -73,6 +73,14 @@ export const HERO = {
   "contents": "Cynnwys",
   "translations": "Cyfieithiadau: "
  },
+ "da-dk": {
+  "headline": "Guide til softwareudvikling",
+  "tagline": "Gratis · åben · vedligeholdt af fællesskabet",
+  "intro": "En guidebog med gode praksisser til softwareudviklingsteams, der dækker arbejdsformer, programmeringshåndværk, arkitektur, sikkerhed, AI, data og analyse, UI/UX, automatisering, levering, drift, flow og ledelse, for startups, virksomheder og offentlige organisationer.",
+  "start": "Begynd at læse",
+  "contents": "Indhold",
+  "translations": "Oversættelser: "
+ },
  "da-001": {
   "headline": "Guide til softwareudvikling",
   "tagline": "Gratis · åben · vedligeholdt af fællesskabet",
@@ -154,6 +162,14 @@ export const HERO = {
   "translations": "Traducciones: "
  },
  "fr-001": {
+  "headline": "Guide de l'ingénierie logicielle",
+  "tagline": "Gratuit · ouvert · maintenu par la communauté",
+  "intro": "Un guide de bonnes pratiques pour les équipes de développement logiciel, couvrant les modes de travail, l'art de la programmation, l'architecture, la sécurité, l'IA, les données et l'analytique, l'UI/UX, l'automatisation, la livraison, l'exploitation, le flux et le management, pour les start-ups, les grandes entreprises et les administrations.",
+  "start": "Commencer la lecture",
+  "contents": "Sommaire",
+  "translations": "Traductions: "
+ },
+ "fr-be": {
   "headline": "Guide de l'ingénierie logicielle",
   "tagline": "Gratuit · ouvert · maintenu par la communauté",
   "intro": "Un guide de bonnes pratiques pour les équipes de développement logiciel, couvrant les modes de travail, l'art de la programmation, l'architecture, la sécurité, l'IA, les données et l'analytique, l'UI/UX, l'automatisation, la livraison, l'exploitation, le flux et le management, pour les start-ups, les grandes entreprises et les administrations.",
@@ -433,6 +449,14 @@ export const HERO = {
   "contents": "Mục lục",
   "translations": "Bản dịch: "
  },
+ "ur-pk": {
+  "headline": "سافٹ ویئر انجینئرنگ گائیڈ",
+  "tagline": "مفت · کھلا · کمیونٹی کے زیر انتظام",
+  "intro": "سافٹ ویئر ڈویلپر ٹیموں کے لیے اچھے عمل کی گائیڈ، جس میں کام کے طریقے، پروگرامنگ کا فن، فن تعمیر، سلامتی، مصنوعی ذہانت، ڈیٹا اور تجزیات، UI/UX، خودکاری، ترسیل، آپریشنز، بہاؤ، اور انتظام شامل ہیں، اسٹارٹ اپس، بڑے اداروں، اور سرکاری اداروں کے لیے۔",
+  "start": "پڑھنا شروع کریں",
+  "contents": "فہرست مضامین",
+  "translations": "تراجم: "
+ },
  "ur-001": {
   "headline": "سافٹ ویئر انجینئرنگ گائیڈ",
   "tagline": "مفت · کھلا · کمیونٹی کے زیر انتظام",
@@ -526,5 +550,8 @@ export const ENDONYMS = {
  "zh-th": "简体中文 (泰国)",
  "hi-np": "हिन्दी (नेपाल)",
  "cy-ar": "Cymraeg (Ariannin)",
- "de-at": "Deutsch (Österreich)"
+ "de-at": "Deutsch (Österreich)",
+ "da-dk": "Dansk (Danmark)",
+ "fr-be": "Français (Belgique)",
+ "ur-pk": "اردو (پاکستان)"
 };

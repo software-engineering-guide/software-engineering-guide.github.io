@@ -7,6 +7,15 @@ the top. Dates use ISO 8601 (YYYY-MM-DD).
 
 ### Added
 
+- Locales `da-dk` (Danish, Denmark), `fr-be` (French, Belgium), and `ur-pk` (Urdu, Pakistan): sibling
+  copies of `da-001`, `fr-fr`, and `ur-001`, not new translations and not reviewed by native speakers.
+
+### Changed
+
+- `tools/gen_sitemap.py` now writes a small `sitemap.xml` index plus one `sitemaps/<code>.xml` per locale (about 1.5 MB each, hreflang alternates kept), replacing a single 80 MB file that exceeded the 50 MB sitemap limit. The output is gitignored build output (`just sitemap`), no longer committed; `tests/validate.py` checks that it generates within the protocol limits.
+
+### Added
+
 - Locales `th-th` and `th-001` (Thai): all 147 chapters translated by hand, with Thai
   directory segments under `หัวข้อ/` and matching `.locale-peer-id` files; both registered in
   `locales.tsv`, each with a `sitemap.xml`.

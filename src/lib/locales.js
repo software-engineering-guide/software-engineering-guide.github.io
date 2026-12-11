@@ -62,7 +62,10 @@ export const LOCALE_LABELS = {
   'zh-th': '中文 - 泰国',
   'hi-np': 'हिन्दी - नेपाल',
   'cy-ar': 'Cymraeg - Ariannin',
-  'de-at': 'Deutsch - Österreich'
+  'de-at': 'Deutsch - Österreich',
+  'da-dk': 'Dansk - Danmark',
+  'fr-be': 'Français - Belgique',
+  'ur-pk': 'اردو - پاکستان'
 };
 
 /** @param {string} code */
@@ -71,7 +74,7 @@ export function localeLabel(code) {
 }
 
 /** Right-to-left locale codes among the ones this site publishes. */
-export const RTL_LOCALES = new Set(['ar-001', 'ar-eg', 'ar-dz', 'ur-001']);
+export const RTL_LOCALES = new Set(['ar-001', 'ar-eg', 'ar-dz', 'ur-001', 'ur-pk']);
 
 /**
  * @param {string} code
