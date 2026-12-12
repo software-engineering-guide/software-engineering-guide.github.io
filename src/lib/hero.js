@@ -1,6 +1,22 @@
 // Hand-authored hero strings (subheadline, intro, and the Translations label) and locale endonyms.
 /** @type {Record<string, Record<string, string>>} */
 export const HERO = {
+ "bho-001": {
+  "headline": "सॉफ्टवेयर इंजीनियरिंग गाइड",
+  "tagline": "मुफ्त · खुल्ला · समुदाय से संभालल",
+  "intro": "सॉफ्टवेयर डेवलपर टीम खातिर अच्छा अभ्यास के गाइड, जे काम के तरीका, प्रोग्रामिंग शिल्प, वास्तुकला, सुरक्षा, AI, डेटा आ विश्लेषण, UI/UX, स्वचालन, डिलीवरी, संचालन, प्रवाह, आ प्रबंधन के कवर करेला, स्टार्टअप, उद्यम, आ सरकारी संगठन खातिर।",
+  "start": "पढ़ल शुरू करीं",
+  "contents": "विषय-सूची",
+  "translations": "अनुवाद: "
+ },
+ "bho-in": {
+  "headline": "सॉफ्टवेयर इंजीनियरिंग गाइड",
+  "tagline": "मुफ्त · खुल्ला · समुदाय से संभालल",
+  "intro": "सॉफ्टवेयर डेवलपर टीम खातिर अच्छा अभ्यास के गाइड, जे काम के तरीका, प्रोग्रामिंग शिल्प, वास्तुकला, सुरक्षा, AI, डेटा आ विश्लेषण, UI/UX, स्वचालन, डिलीवरी, संचालन, प्रवाह, आ प्रबंधन के कवर करेला, स्टार्टअप, उद्यम, आ सरकारी संगठन खातिर।",
+  "start": "पढ़ल शुरू करीं",
+  "contents": "विषय-सूची",
+  "translations": "अनुवाद: "
+ },
  "et-001": {
   "headline": "Tarkvarainseneeria juhend",
   "tagline": "Tasuta · avatud · kogukonna hooldatud",
@@ -589,5 +605,7 @@ export const ENDONYMS = {
  "bg-001": "Български",
  "bg-bg": "Български (България)",
  "et-ee": "Eesti (Eesti)",
- "et-001": "Eesti"
+ "et-001": "Eesti",
+ "bho-in": "भोजपुरी (भारत)",
+ "bho-001": "भोजपुरी"
 };

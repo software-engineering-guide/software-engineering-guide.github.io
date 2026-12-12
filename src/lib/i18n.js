@@ -107,6 +107,39 @@ const OVERRIDES = {
     contentSource: 'Sisu allikas',
     siteSource: 'Saidi allikas'
   },
+  'bho-in': {
+    siteName: 'सॉफ्टवेयर इंजीनियरिंग गाइड',
+    skipToContent: 'मुख्य सामग्री पर जाईं',
+    home: 'मुख्य पन्ना',
+    startHere: 'एहिजा से शुरू करीं',
+    tableOfContents: 'विषय-सूची',
+    examples: 'उदाहरण',
+    contributing: 'योगदान',
+    project: 'परियोजना',
+    part: 'भाग',
+    chapter: 'अध्याय',
+    previous: 'पिछला',
+    next: 'अगिला',
+    pickerLink: 'साइट के लिंक',
+    pickerTheme: 'थीम',
+    pickerLocale: 'भाषा',
+    pickerTextSize: 'पाठ के आकार',
+    pickerShare: 'साझा करीं',
+    shareEmail: 'ईमेल',
+    shareCopyLink: 'लिंक कॉपी करीं',
+    notTranslated: 'ई अध्याय अबले एह भाषा में अनुवाद नइखे भइल। अंग्रेजी मूल देखावल जा रहल बा।',
+    otherLanguages: 'ई भाषा में भी उपलब्ध',
+    viewInEnglish: 'अंग्रेजी में देखीं',
+    filterChapters: 'अध्याय छानीं…',
+    search: 'खोज',
+    searchInput: 'साइट में खोजीं',
+    searchSubmit: 'खोजीं',
+    footerTagline: 'सॉफ्टवेयर डेवलपर टीम खातिर अच्छा अभ्यास के गाइड, जे एह संगठन के तहत प्रकाशित बा',
+    footerOrgSuffix: 'संगठन।',
+    footerLedBy: 'अगुआई',
+    contentSource: 'सामग्री के स्रोत',
+    siteSource: 'साइट के स्रोत'
+  },
   'cy-001': {
     siteName: 'Canllaw Peirianneg Meddalwedd',
     skipToContent: "Neidio i'r prif gynnwys",
@@ -657,6 +690,7 @@ const OVERRIDES = {
   }
 };
 
+OVERRIDES['bho-001'] = OVERRIDES['bho-in'];
 OVERRIDES['et-001'] = OVERRIDES['et-ee'];
 OVERRIDES['bg-bg'] = OVERRIDES['bg-001'];
 OVERRIDES['ur-pk'] = OVERRIDES['ur-001'];
@@ -734,6 +768,20 @@ export const PART_TITLE_OVERRIDES = {
     10: 'Projekti-, toote- ja programmijuhtimine',
     11: 'Voog: avastus- ja tarnetorustikud',
     12: 'Lisad'
+  },
+  'bho-in': {
+    1: 'लोग',
+    2: 'सॉफ्टवेयर प्रोग्रामिंग',
+    3: 'सिस्टम',
+    4: 'सुरक्षा',
+    5: 'UI/UX डिजाइन',
+    6: 'कृत्रिम बुद्धिमत्ता',
+    7: 'डेटा, विश्लेषण, आ अंतर्दृष्टि',
+    8: 'स्वचालन',
+    9: 'संचालन, विश्वसनीयता, आ अवलोकनीयता',
+    10: 'परियोजना/उत्पाद/कार्यक्रम प्रबंधन',
+    11: 'प्रवाह: खोज आ डिलीवरी पाइपलाइन',
+    12: 'परिशिष्ट'
   },
   'cy-001': {
     1: 'Pobl',
@@ -975,6 +1023,7 @@ export const PART_TITLE_OVERRIDES = {
   }
 };
 
+PART_TITLE_OVERRIDES['bho-001'] = PART_TITLE_OVERRIDES['bho-in'];
 PART_TITLE_OVERRIDES['et-001'] = PART_TITLE_OVERRIDES['et-ee'];
 PART_TITLE_OVERRIDES['bg-bg'] = PART_TITLE_OVERRIDES['bg-001'];
 PART_TITLE_OVERRIDES['ur-pk'] = PART_TITLE_OVERRIDES['ur-001'];
