@@ -71,7 +71,9 @@ export const LOCALE_LABELS = {
   'et-ee': 'Eesti - Eesti',
   'et-001': 'Eesti',
   'bho-in': 'भोजपुरी - भारत',
-  'bho-001': 'भोजपुरी'
+  'bho-001': 'भोजपुरी',
+  'cs-cz': 'Čeština - Česko',
+  'cs-001': 'Čeština'
 };
 
 /** @param {string} code */

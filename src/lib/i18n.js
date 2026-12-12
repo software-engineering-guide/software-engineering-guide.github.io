@@ -107,6 +107,39 @@ const OVERRIDES = {
     contentSource: 'Sisu allikas',
     siteSource: 'Saidi allikas'
   },
+  'cs-cz': {
+    siteName: 'Příručka softwarového inženýrství',
+    skipToContent: 'Přejít na hlavní obsah',
+    home: 'Úvodní stránka',
+    startHere: 'Začněte zde',
+    tableOfContents: 'Obsah',
+    examples: 'Příklady',
+    contributing: 'Jak přispět',
+    project: 'Projekt',
+    part: 'Část',
+    chapter: 'Kapitola',
+    previous: 'Předchozí',
+    next: 'Další',
+    pickerLink: 'Odkazy webu',
+    pickerTheme: 'Motiv',
+    pickerLocale: 'Jazyk',
+    pickerTextSize: 'Velikost textu',
+    pickerShare: 'Sdílet',
+    shareEmail: 'E-mail',
+    shareCopyLink: 'Kopírovat odkaz',
+    notTranslated: 'Tato kapitola ještě nebyla do tohoto jazyka přeložena. Zobrazuje se anglický originál.',
+    otherLanguages: 'K dispozici také v jazycích',
+    viewInEnglish: 'Zobrazit v angličtině',
+    filterChapters: 'Filtrovat kapitoly…',
+    search: 'Hledat',
+    searchInput: 'Hledat na webu',
+    searchSubmit: 'Hledat',
+    footerTagline: 'Příručka osvědčených postupů pro týmy softwarových vývojářů, vydávaná organizací',
+    footerOrgSuffix: '.',
+    footerLedBy: 'Vede',
+    contentSource: 'Zdroj obsahu',
+    siteSource: 'Zdroj webu'
+  },
   'bho-in': {
     siteName: 'सॉफ्टवेयर इंजीनियरिंग गाइड',
     skipToContent: 'मुख्य सामग्री पर जाईं',
@@ -690,6 +723,7 @@ const OVERRIDES = {
   }
 };
 
+OVERRIDES['cs-001'] = OVERRIDES['cs-cz'];
 OVERRIDES['bho-001'] = OVERRIDES['bho-in'];
 OVERRIDES['et-001'] = OVERRIDES['et-ee'];
 OVERRIDES['bg-bg'] = OVERRIDES['bg-001'];
@@ -768,6 +802,20 @@ export const PART_TITLE_OVERRIDES = {
     10: 'Projekti-, toote- ja programmijuhtimine',
     11: 'Voog: avastus- ja tarnetorustikud',
     12: 'Lisad'
+  },
+  'cs-cz': {
+    1: 'Lidé',
+    2: 'Programování softwaru',
+    3: 'Systémy',
+    4: 'Bezpečnost',
+    5: 'UI/UX design',
+    6: 'Umělá inteligence',
+    7: 'Data, analytika a poznatky',
+    8: 'Automatizace',
+    9: 'Provoz, spolehlivost a observabilita',
+    10: 'Řízení projektů, produktů a programů',
+    11: 'Tok: pipeline discovery a dodávání',
+    12: 'Přílohy'
   },
   'bho-in': {
     1: 'लोग',
@@ -1023,6 +1071,7 @@ export const PART_TITLE_OVERRIDES = {
   }
 };
 
+PART_TITLE_OVERRIDES['cs-001'] = PART_TITLE_OVERRIDES['cs-cz'];
 PART_TITLE_OVERRIDES['bho-001'] = PART_TITLE_OVERRIDES['bho-in'];
 PART_TITLE_OVERRIDES['et-001'] = PART_TITLE_OVERRIDES['et-ee'];
 PART_TITLE_OVERRIDES['bg-bg'] = PART_TITLE_OVERRIDES['bg-001'];

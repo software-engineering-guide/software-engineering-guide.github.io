@@ -1,6 +1,22 @@
 // Hand-authored hero strings (subheadline, intro, and the Translations label) and locale endonyms.
 /** @type {Record<string, Record<string, string>>} */
 export const HERO = {
+ "cs-001": {
+  "headline": "Příručka softwarového inženýrství",
+  "tagline": "Zdarma · otevřená · udržovaná komunitou",
+  "intro": "Příručka osvědčených postupů pro týmy softwarových vývojářů, která pokrývá způsoby práce, řemeslo programování, architekturu, bezpečnost, umělou inteligenci, data a analytiku, UI/UX, automatizaci, dodávání, provoz, tok a řízení, pro startupy, podniky a státní organizace.",
+  "start": "Začít číst",
+  "contents": "Obsah",
+  "translations": "Překlady: "
+ },
+ "cs-cz": {
+  "headline": "Příručka softwarového inženýrství",
+  "tagline": "Zdarma · otevřená · udržovaná komunitou",
+  "intro": "Příručka osvědčených postupů pro týmy softwarových vývojářů, která pokrývá způsoby práce, řemeslo programování, architekturu, bezpečnost, umělou inteligenci, data a analytiku, UI/UX, automatizaci, dodávání, provoz, tok a řízení, pro startupy, podniky a státní organizace.",
+  "start": "Začít číst",
+  "contents": "Obsah",
+  "translations": "Překlady: "
+ },
  "bho-001": {
   "headline": "सॉफ्टवेयर इंजीनियरिंग गाइड",
   "tagline": "मुफ्त · खुल्ला · समुदाय से संभालल",
@@ -607,5 +623,7 @@ export const ENDONYMS = {
  "et-ee": "Eesti (Eesti)",
  "et-001": "Eesti",
  "bho-in": "भोजपुरी (भारत)",
- "bho-001": "भोजपुरी"
+ "bho-001": "भोजपुरी",
+ "cs-cz": "Čeština (Česko)",
+ "cs-001": "Čeština"
 };
