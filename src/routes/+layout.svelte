@@ -3,7 +3,10 @@
   import { page } from '$app/state';
   import { goto } from '$app/navigation';
   import Sidebar from '#lib/Sidebar.svelte';
-  import PickerBar from '@lilydesignsystem/svelte-picker-bar';
+  import PickerBar, { DEFAULT_THEMES } from '@lilydesignsystem/svelte-picker-bar';
+  // The picker menus' option lists are left empty while prerendering: written
+  // into every page they bloat the build past GitHub Pages' 1 GB limit.
+  import { browser } from '$app/env';
   import manifest from '#lib/manifest.json';
   import { locales as availableLocales, resolveLocale, topicsBase, topicsSlug } from '#lib/content.js';
   import { localeLabel, DEFAULT_LOCALE } from '#lib/locales.js';
@@ -162,8 +165,9 @@
         linkProps={{ navigate: goto }}
         searchProps={{ navigate: goto }}
         themesUrl="/themes/"
+        themes={browser ? DEFAULT_THEMES : []}
         themeProps={{ storageKey: 'lily-theme', detectFromSystem: true }}
-        locales={pickerLocales}
+        locales={browser ? pickerLocales : []}
         localeProps={{
           defaultValue: currentLocale,
           localeLabels: Object.fromEntries(pickerLocales.map((code) => [code, localeLabel(code)])),
