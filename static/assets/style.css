@@ -2,7 +2,7 @@
  *
  * Built on the Lily Design System palette and class-hook conventions
  * (see https://lilydesignsystem.com/) plus book-specific additions for
- * the sidebar, breadcrumbs, and chapter pager. Pages are served static
+ * breadcrumbs, and chapter pager. Pages are served static
  * from GitHub Pages; no CSS is shipped by Lily itself, so this file is
  * the design.
  */
@@ -33,7 +33,6 @@
   --lily-radius-lg: var(--radius-box, 0.75rem);
   --lily-content-max: 78rem;
   --lily-prose-max: 42rem;
-  --lily-sidebar-width: 18rem;
   --lily-font-sans: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
   --lily-font-mono: ui-monospace, SFMono-Regular, "SF Mono", Menlo, Consolas, "Liberation Mono", monospace;
 }
@@ -495,13 +494,6 @@ kbd {
   padding: 3rem 1.5rem;
 }
 
-.site-main.has-sidebar {
-  display: grid;
-  grid-template-columns: var(--lily-sidebar-width) minmax(0, 1fr);
-  gap: 3rem;
-  align-items: start;
-}
-
 .prose { max-width: var(--lily-prose-max); }
 .prose ul, .prose ol { padding-left: 1.5rem; }
 .prose li { margin-bottom: 0.25rem; }
@@ -820,80 +812,6 @@ details.faq-item p { margin-top: 0.75rem; }
 .callout-warning { background: #fff7ed; border-left-color: var(--lily-warning); }
 .callout-success { background: #f0fdf4; border-left-color: var(--lily-success); }
 
-/* ---------------------------------------------------------------------- */
-/* Book-specific: sidebar navigation                                      */
-/* ---------------------------------------------------------------------- */
-
-.sidebar {
-  /* Collides with the Lily theme's ".sidebar" panel component
-   * (background-color/padding/border-radius via theme-only variables);
-   * this is a borderless in-flow nav column, not a boxed panel. */
-  background: none;
-  border-radius: 0;
-  position: sticky;
-  top: 5.5rem;
-  max-height: calc(100vh - 7rem);
-  overflow-y: auto;
-  font-size: 0.9rem;
-  padding: 0 0.5rem 0 0;
-}
-.sidebar-search {
-  display: block;
-  width: 100%;
-  font: inherit;
-  font-size: 0.9rem;
-  padding: 0.5rem 0.75rem;
-  border: 2px solid var(--lily-border-strong);
-  border-radius: var(--lily-radius);
-  margin-bottom: 1rem;
-  background: var(--lily-card-bg);
-}
-.sidebar-search:focus { outline: none; border-color: var(--lily-primary); }
-
-.sidebar-part {
-  border: none;
-  margin-bottom: 0.25rem;
-}
-.sidebar-part summary {
-  cursor: pointer;
-  list-style: none;
-  font-weight: 700;
-  padding: 0.4rem 0.5rem;
-  border-radius: var(--lily-radius);
-  color: var(--lily-text);
-}
-.sidebar-part summary::-webkit-details-marker { display: none; }
-.sidebar-part summary:hover { background: var(--lily-border); }
-.sidebar-part summary .part-number {
-  display: inline-block;
-  min-width: 1.5rem;
-  color: var(--lily-primary);
-}
-
-.sidebar-chapter-list {
-  list-style: none;
-  margin: 0.15rem 0 0.75rem;
-  padding: 0 0 0 0.5rem;
-  border-left: 2px solid var(--lily-border);
-}
-.sidebar-chapter-list li { margin: 0; }
-.sidebar-chapter-list a {
-  display: block;
-  padding: 0.3rem 0.6rem;
-  border-radius: var(--lily-radius);
-  color: var(--lily-text-muted);
-  text-decoration: none;
-  line-height: 1.35;
-}
-.sidebar-chapter-list a:hover { background: var(--lily-border); color: var(--lily-text); }
-.sidebar-chapter-list a[aria-current="page"] {
-  background: #eef2ff;
-  color: var(--lily-primary);
-  font-weight: 600;
-}
-.sidebar-chapter-list .decimal { color: var(--lily-text-subtle); margin-right: 0.35em; font-variant-numeric: tabular-nums; }
-.sidebar-part[data-current="true"] summary { color: var(--lily-primary); }
-
 /* Book-specific: breadcrumb, chapter meta, pager */
 
 .breadcrumb {
@@ -982,19 +900,6 @@ details.faq-item p { margin-top: 0.75rem; }
 .toc-chapter-list[hidden] { display: none; }
 
 /* Responsive helpers */
-
-@media (max-width: 900px) {
-  .site-main.has-sidebar {
-    grid-template-columns: 1fr;
-  }
-  .sidebar {
-    position: static;
-    max-height: none;
-    border-bottom: 1px solid var(--lily-border);
-    padding-bottom: 1.5rem;
-    margin-bottom: 1.5rem;
-  }
-}
 
 @media (max-width: 640px) {
   .site-nav { width: 100%; justify-content: flex-start; }

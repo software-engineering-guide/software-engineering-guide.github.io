@@ -2,7 +2,6 @@
   import SearchGate from '#lib/SearchGate.svelte';
   import { page } from '$app/state';
   import { goto } from '$app/navigation';
-  import Sidebar from '#lib/Sidebar.svelte';
   import PickerBar, { DEFAULT_THEMES } from '@lilydesignsystem/svelte-picker-bar';
   // The picker menus' option lists are left empty while prerendering: written
   // into every page they bloat the build past GitHub Pages' 1 GB limit.
@@ -63,10 +62,6 @@
     { label: 'GitHub', href: 'https://github.com/software-engineering-guide/software-engineering-guide', newTab: true }
   ]);
 
-  let showSidebar = $derived(
-    pathname.startsWith('/front-matter/') || (urlLocale !== null && pathname.startsWith(`${topicsBase(urlSegment)}/`))
-  );
-  let currentSlug = $derived(showSidebar ? (pathname.split('/').filter(Boolean).pop() ?? null) : null);
 
   /** @param {string} href */
   function isCurrent(href) {
@@ -186,15 +181,7 @@
   </div>
 </header>
 
-<main id="main" class="site-main" class:has-sidebar={showSidebar}>
-  {#if showSidebar}
-    <Sidebar
-      {currentSlug}
-      locale={currentLocale}
-      base={localeBase}
-      placeholder={headerUi.filterChapters}
-    />
-  {/if}
+<main id="main" class="site-main">
   <div class="site-content">
     <SearchGate {children} />
   </div>

@@ -75,7 +75,7 @@ themes are not committed at all.
   `contributing/[slug]/`, `project/[slug]/` : English-only dynamic routes that
   prerender one page per Markdown file, using `entries()` to enumerate slugs
   from the manifest.
-- `src/lib/Sidebar.svelte`, `Breadcrumb.svelte`, `ChapterPager.svelte` : the
+- `src/lib/Breadcrumb.svelte`, `ChapterPager.svelte` : the
   book chrome.
 - `scripts/remark-chapter-links.mjs` : auto-links plain-text chapter
   cross-references ("see chapter 8.1") to their route, mirroring the
