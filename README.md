@@ -83,7 +83,7 @@ themes are not committed at all.
 - `static/assets/style.css` : the whole design — Lily is headless and ships
   no CSS, so this hand-authored stylesheet (using Lily's semantic class
   hooks: `.button`, `.card`, `.prose`, …) is the site's look.
-- `static/themes/` : the 45 Lily reference themes the theme picker loads
+- `static/themes/` : the 74 Lily reference themes; the theme picker loads the ones it lists from here
   (`themesUrl="/themes/"`). Not committed: `scripts/copy-lily-themes.mjs`
   copies them from the
   [`@lilydesignsystem/themes`](https://www.npmjs.com/package/@lilydesignsystem/themes)

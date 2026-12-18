@@ -5,6 +5,16 @@ the top. Dates use ISO 8601 (YYYY-MM-DD).
 
 ## [Unreleased]
 
+### Changed
+
+- Site: update the Lily Design System themes to 0.16.0 and the picker bar to 0.12.0, with its pickers. The theme
+  picker now lists 67 themes alphabetically, including the new "NHS Wales DHCW Light" and "NHS Wales DHCW Dark".
+
+### Removed
+
+- Site: the sidebar listing every chapter, to shrink the build. The contents page, breadcrumbs, and
+  previous/next links still provide navigation.
+
 ### Fixed
 
 - Site build: skip the book repository's sitemap generator when building the standalone site repository,
